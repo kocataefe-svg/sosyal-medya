@@ -7,7 +7,7 @@
 
 **Not:** 1-6 Ara plan parçalarının hiçbiri teyit edilemedi (Chrome kapalı, Efe yazmadı). Bu hafta yük 2 feed parçasına indirildi; paylaşıldığı teyit edilen parça bir sonraki yedekle değiştirilir. Higgsfield malzemesi Efe onaylamadan plana girmez (17 Kas).
 
-> **GEÇERSİZ (7 Ara 2026, Efe):** Efe eski planlara uyamadığını, hepsinin geçersiz sayılmasını söyledi. Bu tablo artık takip edilmez. Yeni çalışma şekli: Efe düzenli kendisi paylaşır ya da Claude, planlara ve Efe'nin beğendiği örnek reels/postlara bakarak paylaşıma hazır içerik üretmek için önce Efe'den izin ister. Sadece Efe'nin onayladığı hazır içerikler takvime girer. Onay bekleyenler: carousel "First time eating Turkish?" (`icerikler/fuego-restaurant-instagram/carousel/2026-12-08-first-time-eating-turkish/`), Yılbaşı test 01 "New year, same çay".
+> **GEÇERSİZ (7 Ara 2026, Efe):** Efe eski planlara uyamadığını, hepsinin geçersiz sayılmasını söyledi. Bu tablo artık takip edilmez. Yeni çalışma şekli: Efe düzenli kendisi paylaşır ya da Claude, planlara ve Efe'nin beğendiği örnek reels/postlara bakarak paylaşıma hazır içerik üretmek için önce Efe'den izin ister. Sadece Efe'nin onayladığı hazır içerikler takvime girer. **Paylaşıldı:** carousel "First time eating Turkish?" (7 Ara akşamı, Efe). Hazır bekleyen: Yılbaşı carousel'i (4 kare, 26-28 Ara).
 
 ## Plan
 
