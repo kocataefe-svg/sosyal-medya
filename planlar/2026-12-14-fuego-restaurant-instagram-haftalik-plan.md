@@ -5,7 +5,7 @@ Kural (Efe, 7 Ara): İçeriği Claude üretir, Efe onaylar ve paylaşır. Higgsf
 | Gün | Parça | Durum | Hedef |
 |---|---|---|---|
 | Hafta içi | Noel Baba AI reels (gözlükten geçiş / gerçek teras finali) | Efe seçimi bekleniyor | reach |
-| Hafta içi | "Fuego 2026 Wrapped" carousel taslağı (5 kare) | Üretilecek, onaya sunulacak | kaydetme |
+| 28-31 Ara 20:00 | "Fuego 2026 Wrapped" carousel (5 kare, /mnt/project-files/fuego/2026-12-wrapped/) | Hazır (16 Ara), Efe onayı bekleniyor | kaydetme |
 | 18 Ara | 3 aylık hedef kapanışı + yeni dönem hedefi | Efe kararı | — |
 | 26-28 Ara 20:00 | Yılbaşı carousel'i (4 kare, /mnt/project-files/fuego/2026-12-yilbasi/) | Hazır | kaydetme |
 
