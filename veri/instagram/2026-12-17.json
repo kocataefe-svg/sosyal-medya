@@ -1,0 +1,23 @@
+{
+  "kaynak": "Chrome (Browser 1), instagram.com/accounts/insights/?timeframe=7, salt okunur",
+  "okunma": "2026-12-17T09:00Z",
+  "donem": "son 7 gün (~10-16 Ara 2026)",
+  "goruntulemeler": 300,
+  "goruntuleme_takipci_payi": 68.3,
+  "goruntuleme_takipci_disi_payi": 31.7,
+  "goruntuleyen_hesaplar": 114,
+  "goruntuleme_icerik_turu": {"hikayeler": 69.1, "gonderiler": 22.7, "reels": 8.2},
+  "etkilesimler": 34,
+  "etkilesim_takipci_payi": 97.1,
+  "etkilesim_takipci_disi_payi": 2.9,
+  "etkilesimde_bulunan_hesaplar": 22,
+  "etkilesim_icerik_turu": {"hikayeler": 91.2, "gonderiler": 8.8},
+  "basta_gelen_icerik": {"tarih": "2026-12-11", "tur": "hikaye (video)", "goruntuleme": 79, "etkilesim": 11},
+  "profil_hareketleri": 19,
+  "profil_ziyaretleri": 17,
+  "harici_baglanti_dokunmalari": 2,
+  "takipci": 430,
+  "gonderi_sayisi": 45,
+  "en_aktif_saatler_pazartesi": {"00": 86, "03": 34, "06": 53, "09": 105, "12": 120, "15": 129, "18": 133, "21": 135},
+  "okunmamis_dm_rozeti": 4
+}
